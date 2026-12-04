@@ -1,0 +1,1 @@
+# Rakuten Shorts Media Assets
